@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 
 . (Join-Path $PSScriptRoot 'TestHelpers.ps1')
 
-$apiPath = Join-Path $PSScriptRoot '..\mods-unpacked\Remus-Utils\remus_utils.gd'
+$apiPath = Join-Path $PSScriptRoot '..\mods-unpacked\RemusRD-Utils\remus_utils.gd'
 
 Assert-Contains -Path $apiPath -Pattern 'func register_popup_action(definition: Dictionary) -> void:' -Message 'Missing register_popup_action.'
 Assert-Contains -Path $apiPath -Pattern 'func get_popup_actions(context: Dictionary) -> Array:' -Message 'Missing get_popup_actions.'

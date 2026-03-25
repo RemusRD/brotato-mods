@@ -1,11 +1,11 @@
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
-$manifestPath = Join-Path $PSScriptRoot '..\mods-unpacked\Remus-Utils\manifest.json'
+$manifestPath = Join-Path $PSScriptRoot '..\mods-unpacked\RemusRD-Utils\manifest.json'
 $manifest = Get-Content $manifestPath -Raw | ConvertFrom-Json
 
-if ($manifest.namespace -ne 'Remus') {
-    throw 'Expected namespace Remus.'
+if ($manifest.namespace -ne 'RemusRD') {
+    throw 'Expected namespace RemusRD.'
 }
 
 if ($manifest.name -ne 'Utils') {

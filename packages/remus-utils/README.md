@@ -3,6 +3,14 @@
 Initial scaffold for a Brotato utility mod that makes UI-heavy feature mods
 additive instead of mutually destructive.
 
+## Status
+
+`WIP`
+
+This is an infrastructure mod. It is meant to be depended on by future `RemusRD`
+mods and potentially other mod authors. In its current state, most players
+should not expect visible gameplay changes just by enabling it alone.
+
 ## License
 
 This project is licensed under `MPL-2.0`.
@@ -48,7 +56,7 @@ shop-side widgets.
 
 The first iteration exposes a singleton node named `RemusUtils` under:
 
-`/root/ModLoader/Remus-Utils/RemusUtils`
+`/root/ModLoader/RemusRD-Utils/RemusUtils`
 
 Public API:
 

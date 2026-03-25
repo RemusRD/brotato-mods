@@ -1,9 +1,9 @@
 extends Node
 
-const MOD_ID = "Remus-Utils"
+const MOD_ID = "RemusRD-Utils"
 
 func _init() -> void:
-	var utils = load("res://mods-unpacked/Remus-Utils/remus_utils.gd").new()
+	var utils = load("res://mods-unpacked/RemusRD-Utils/remus_utils.gd").new()
 	utils.name = "RemusUtils"
 	add_child(utils)
 

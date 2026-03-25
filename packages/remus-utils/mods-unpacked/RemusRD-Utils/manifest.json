@@ -1,13 +1,13 @@
 {
   "name": "Utils",
-  "namespace": "Remus",
+  "namespace": "RemusRD",
   "version_number": "0.1.0",
   "description": "Shared shop UI extension points for additive Brotato mods.",
   "website_url": "",
   "dependencies": [],
   "extra": {
     "godot": {
-      "authors": ["Remus"],
+      "authors": ["RemusRD"],
       "incompatibilities": [],
       "optional_dependencies": [],
       "load_before": [],
