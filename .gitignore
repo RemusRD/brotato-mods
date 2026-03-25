@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+*.zip
+*.bak
+*.tmp
+*.log
+
+publish/
+dist/
+out/
