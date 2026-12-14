@@ -2,6 +2,16 @@
 
 Monorepo for additive Brotato mods and compatibility layers.
 
+## Find overlapping Godot mods
+
+[Mod overlap scanner](docs/mod-overlap.md) lists the scripts and methods
+multiple mods change, with source line numbers. Run it locally or in CI.
+Python 3.10+ only, no game installation or dependencies required.
+
+```sh
+python3 scripts/mod_overlap.py first.zip second.zip
+```
+
 ## Packages
 
 - `packages/remus-utils`

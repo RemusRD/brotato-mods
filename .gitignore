@@ -12,3 +12,5 @@ Thumbs.db
 publish/
 dist/
 out/
+
+__pycache__/
